@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A sample of https://jobiba.com/rss/jobs/nurse with two items. The jobs and their employers are made up. -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Nurse Jobs on Jobiba</title>
+    <link>https://jobiba.com/jobs/nurse</link>
+    <description>Latest Nurse job listings on Jobiba.com</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 21 Dec 2026 04:00:00 GMT</lastBuildDate>
+    <atom:link href="https://jobiba.com/rss/jobs/nurse" rel="self" type="application/rss+xml"/>
+    <ttl>30</ttl>
+    <item>
+      <title>Staff Nurse at Example Clinic — Dubai, United Arab Emirates</title>
+      <link>https://jobiba.com/job/staff-nurse-example-clinic-6f1c2b8e</link>
+      <guid isPermaLink="true">https://jobiba.com/job/staff-nurse-example-clinic-6f1c2b8e</guid>
+      <pubDate>Sun, 20 Dec 2026 08:15:00 GMT</pubDate>
+      <description><![CDATA[Example Clinic is looking for a registered Staff Nurse for its outpatient department. Day shifts, five days a week. A valid DHA licence and two years of hospital experience are needed …]]></description>
+      <dc:creator>Example Clinic</dc:creator>
+      <category domain="location">Dubai, United Arab Emirates</category>
+      <category domain="employment_type">Full time</category>
+      <category domain="department">Nursing</category>
+    </item>
+    <item>
+      <title>ICU Nurse at Sample Hospital — Pune, Maharashtra, India</title>
+      <link>https://jobiba.com/job/icu-nurse-sample-hospital-a41d93c0</link>
+      <guid isPermaLink="true">https://jobiba.com/job/icu-nurse-sample-hospital-a41d93c0</guid>
+      <pubDate>Sat, 19 Dec 2026 11:40:00 GMT</pubDate>
+      <description><![CDATA[Sample Hospital is hiring ICU nurses for its new critical care wing. GNM or B.Sc. Nursing with a state registration; rotating shifts …]]></description>
+      <dc:creator>Sample Hospital</dc:creator>
+      <category domain="location">Pune, Maharashtra, India</category>
+      <category domain="employment_type">Full time</category>
+    </item>
+  </channel>
+</rss>
